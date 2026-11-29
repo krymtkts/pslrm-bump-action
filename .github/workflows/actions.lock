@@ -23,6 +23,6 @@ dependencies:
         repo_id: 197814629
     'krymtkts/pslrm-bump-action@main':
         ref: 'main'
-        commit: 'sha1-d283e714dc04ada97cdf25823a80a61d958d0524'
+        commit: 'sha1-bd074cd74527b9a7016bfbb0050d0262b7b8bde7'
         owner_id: 13184040
         repo_id: 1208598156
