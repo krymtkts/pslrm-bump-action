@@ -1,7 +1,7 @@
 @{
     'Microsoft.PowerShell.PSResourceGet' = @{
         'Repository' = 'PSGallery'
-        'Version' = '1.3.1'
+        'Version' = '2.0.0-preview1'
     }
     'pslrm' = @{
         'Repository' = 'PSGallery'
